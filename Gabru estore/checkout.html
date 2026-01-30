@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Gabru</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-pattern"></div>
+    
+    <header>
+        <nav>
+            <div class="logo">Gabru</div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-btn">← Back to Cart</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-container">
+        <div class="checkout-page">
+            <div class="checkout-form">
+                <h1>Checkout</h1>
+
+                <div class="checkout-section">
+                    <h2>1. Shipping Information</h2>
+                    <form class="form-grid">
+                        <div class="form-group full-width">
+                            <label>Full Name *</label>
+                            <input type="text" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone *</label>
+                            <input type="tel" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Address *</label>
+                            <input type="text" placeholder="Street address" required>
+                        </div>
+                        <div class="form-group">
+                            <label>City *</label>
+                            <input type="text" placeholder="City" required>
+                        </div>
+                        <div class="form-group">
+                            <label>State *</label>
+                            <select required>
+                                <option value="">Select State</option>
+                                <option>Punjab</option>
+                                <option>Delhi</option>
+                                <option>Maharashtra</option>
+                                <option>Karnataka</option>
+                                <option>Tamil Nadu</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>PIN Code *</label>
+                            <input type="text" placeholder="123456" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Country *</label>
+                            <input type="text" value="India" readonly>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="checkout-section">
+                    <h2>2. Payment Method</h2>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" checked>
+                            <div class="option-content">
+                                <span class="icon">💳</span>
+                                <div>
+                                    <div class="option-title">Credit/Debit Card</div>
+                                    <div class="option-desc">Visa, Mastercard, Rupay</div>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="payment-option">
+                            <input type="radio" name="payment">
+                            <div class="option-content">
+                                <span class="icon">📱</span>
+                                <div>
+                                    <div class="option-title">UPI</div>
+                                    <div class="option-desc">Google Pay, PhonePe, Paytm</div>
+                                </div>
+                            </div>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment">
+                            <div class="option-content">
+                                <span class="icon">🏦</span>
+                                <div>
+                                    <div class="option-title">Net Banking</div>
+                                    <div class="option-desc">All major banks supported</div>
+                                </div>
+                            </div>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment">
+                            <div class="option-content">
+                                <span class="icon">💵</span>
+                                <div>
+                                    <div class="option-title">Cash on Delivery</div>
+                                    <div class="option-desc">Pay when you receive</div>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="card-details" id="cardDetails">
+                        <h3>Card Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label>Card Number</label>
+                                <input type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+                            </div>
+                            <div class="form-group">
+                                <label>Expiry Date</label>
+                                <input type="text" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" placeholder="123" maxlength="3">
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Cardholder Name</label>
+                                <input type="text" placeholder="Name on card">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-section">
+                    <label class="checkbox-label">
+                        <input type="checkbox" checked>
+                        <span>Save this information for faster checkout next time</span>
+                    </label>
+                </div>
+
+                <button class="place-order-btn" onclick="placeOrder()">Place Order</button>
+            </div>
+
+            <div class="order-summary-sidebar">
+                <h2>Order Summary</h2>
+
+                <div class="summary-items">
+                    <div class="summary-item">
+                        <div class="item-thumb">📱</div>
+                        <div class="item-info">
+                            <div class="item-name">Galaxy Ultra Pro X</div>
+                            <div class="item-qty">Qty: 1</div>
+                        </div>
+                        <div class="item-price">₹45,999</div>
+                    </div>
+
+                    <div class="summary-item">
+                        <div class="item-thumb">🎧</div>
+                        <div class="item-info">
+                            <div class="item-name">SoundMax Wireless</div>
+                            <div class="item-qty">Qty: 2</div>
+                        </div>
+                        <div class="item-price">₹17,998</div>
+                    </div>
+
+                    <div class="summary-item">
+                        <div class="item-thumb">⌚</div>
+                        <div class="item-info">
+                            <div class="item-name">Pulse Smartwatch</div>
+                            <div class="item-qty">Qty: 1</div>
+                        </div>
+                        <div class="item-price">₹12,499</div>
+                    </div>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>₹76,496</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span class="free-tag">FREE</span>
+                </div>
+                <div class="summary-row">
+                    <span>Discount</span>
+                    <span class="discount">-₹5,000</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span>₹71,496</span>
+                </div>
+
+                <div class="security-badges">
+                    <div class="badge">🔒 Secure Payment</div>
+                    <div class="badge">✓ Verified Seller</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function placeOrder() {
+            // Simulate order placement
+            if (confirm('Confirm order placement?')) {
+                alert('Order placed successfully! Order ID: #VTX' + Math.floor(Math.random() * 1000000));
+                window.location.href = 'index.html';
+            }
+        }
+    </script>
+</body>
+</html>

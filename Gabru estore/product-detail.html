@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Ultra Pro X - Gabru</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-pattern"></div>
+    
+    <header>
+        <nav>
+            <div class="logo">Gabru</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more...">
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="nav-btn">Login</a>
+                <a href="cart.html" class="nav-btn cart-btn">
+                    Cart
+                    <span class="cart-count">3</span>
+                </a>
+            </div>
+        </nav>
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="categories.html">Categories</a>
+            <a href="deals.html">Deals</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / <a href="products.html">Products</a> / <a href="categories.html?cat=electronics">Electronics</a> / Galaxy Ultra Pro X
+        </div>
+
+        <div class="product-detail">
+            <div class="product-gallery">
+                <div class="main-image">📱</div>
+                <div class="thumbnail-images">
+                    <div class="thumbnail active">📱</div>
+                    <div class="thumbnail">📷</div>
+                    <div class="thumbnail">🔋</div>
+                    <div class="thumbnail">💾</div>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <h1>Galaxy Ultra Pro X</h1>
+                <div class="product-rating-detail">
+                    <span class="stars-large">★★★★★</span>
+                    <span class="rating-text">4.8 (234 reviews)</span>
+                </div>
+
+                <div class="price-section">
+                    <div class="current-price">₹45,999</div>
+                    <div class="original-price">₹55,999</div>
+                    <div class="discount-badge">18% OFF</div>
+                </div>
+
+                <div class="product-info-section">
+                    <h3>Product Description</h3>
+                    <p>Experience the future of mobile technology with the Galaxy Ultra Pro X. Featuring a stunning 6.7" AMOLED display, 108MP camera system, and lightning-fast 5G connectivity. Perfect for professionals and tech enthusiasts alike.</p>
+                </div>
+
+                <div class="product-info-section">
+                    <h3>Key Features</h3>
+                    <ul class="feature-list">
+                        <li>6.7" Dynamic AMOLED Display (120Hz)</li>
+                        <li>108MP Triple Camera System</li>
+                        <li>Snapdragon 8 Gen 3 Processor</li>
+                        <li>12GB RAM + 256GB Storage</li>
+                        <li>5000mAh Battery with 65W Fast Charging</li>
+                        <li>IP68 Water & Dust Resistance</li>
+                    </ul>
+                </div>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <h4>Color</h4>
+                        <div class="color-options">
+                            <button class="color-btn active" style="background: #000"></button>
+                            <button class="color-btn" style="background: #4169E1"></button>
+                            <button class="color-btn" style="background: #C0C0C0"></button>
+                            <button class="color-btn" style="background: #FFD700"></button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <h4>Storage</h4>
+                        <div class="storage-options">
+                            <button class="storage-btn">128GB</button>
+                            <button class="storage-btn active">256GB</button>
+                            <button class="storage-btn">512GB</button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <h4>Quantity</h4>
+                        <div class="quantity-selector">
+                            <button class="qty-btn" onclick="decreaseQty()">−</button>
+                            <input type="number" value="1" id="quantity" min="1" max="10">
+                            <button class="qty-btn" onclick="increaseQty()">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-primary-large" onclick="addToCart()">Add to Cart</button>
+                    <button class="btn-secondary-large" onclick="buyNow()">Buy Now</button>
+                </div>
+
+                <div class="delivery-info">
+                    <div class="info-item">
+                        <span class="icon">🚚</span>
+                        <span>Free Delivery on orders above ₹500</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">↩️</span>
+                        <span>7 Days Return Policy</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">✓</span>
+                        <span>1 Year Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reviews-section">
+            <h2>Customer Reviews</h2>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">A</div>
+                        <div>
+                            <div class="reviewer-name">Amit Kumar</div>
+                            <div class="review-date">January 15, 2026</div>
+                        </div>
+                    </div>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <p class="review-text">Excellent phone! The camera quality is outstanding and the battery lasts all day. Highly recommended!</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">P</div>
+                        <div>
+                            <div class="reviewer-name">Priya Sharma</div>
+                            <div class="review-date">January 10, 2026</div>
+                        </div>
+                    </div>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <p class="review-text">Best purchase of 2026! The display is gorgeous and performance is lightning fast. Worth every rupee.</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">R</div>
+                        <div>
+                            <div class="reviewer-name">Rahul Singh</div>
+                            <div class="review-date">January 5, 2026</div>
+                        </div>
+                    </div>
+                    <div class="review-rating">★★★★☆</div>
+                </div>
+                <p class="review-text">Great phone overall. Only minor issue is it gets a bit warm during gaming, but that's expected with flagship specs.</p>
+            </div>
+        </div>
+
+        <section class="related-products">
+            <h2>You May Also Like</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="window.location.href='product-detail.html'">
+                    <div class="product-image">🎧</div>
+                    <div class="product-info">
+                        <div class="product-category">Electronics</div>
+                        <div class="product-name">SoundMax Wireless</div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(567)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">₹8,999</div>
+                            <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="window.location.href='product-detail.html'">
+                    <div class="product-image">⌚</div>
+                    <div class="product-info">
+                        <div class="product-category">Electronics</div>
+                        <div class="product-name">Pulse Smartwatch Elite</div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(423)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">₹12,499</div>
+                            <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="window.location.href='product-detail.html'">
+                    <div class="product-image">💼</div>
+                    <div class="product-info">
+                        <div class="product-category">Fashion</div>
+                        <div class="product-name">Executive Leather Bag</div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">₹5,999</div>
+                            <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="window.location.href='product-detail.html'">
+                    <div class="product-image">🎮</div>
+                    <div class="product-info">
+                        <div class="product-category">Gaming</div>
+                        <div class="product-name">NextGen Console Pro</div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(892)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">₹38,999</div>
+                            <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Gabru</h3>
+                <p>Redefining online shopping with curated collections and exceptional service.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul class="footer-links">
+                    <li><a href="deals.html">New Arrivals</a></li>
+                    <li><a href="products.html">Best Sellers</a></li>
+                    <li><a href="deals.html">Sale</a></li>
+                    <li><a href="categories.html">Collections</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gabru. Crafted with precision and passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function increaseQty() {
+            const qty = document.getElementById('quantity');
+            if (qty.value < 10) qty.value = parseInt(qty.value) + 1;
+        }
+        
+        function decreaseQty() {
+            const qty = document.getElementById('quantity');
+            if (qty.value > 1) qty.value = parseInt(qty.value) - 1;
+        }
+        
+        function buyNow() {
+            addToCart();
+            window.location.href = 'checkout.html';
+        }
+    </script>
+</body>
+</html>

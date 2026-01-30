@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Gabru</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-pattern"></div>
+    
+    <header>
+        <nav>
+            <div class="logo">Gabru</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more...">
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="nav-btn">Login</a>
+                <a href="cart.html" class="nav-btn cart-btn">
+                    Cart
+                    <span class="cart-count">3</span>
+                </a>
+            </div>
+        </nav>
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="categories.html">Categories</a>
+            <a href="deals.html">Deals</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>All Products</h1>
+            <p>Explore our entire collection of premium products</p>
+        </div>
+
+        <div class="products-page">
+            <aside class="filters-sidebar">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label><input type="checkbox"> Electronics</label>
+                    <label><input type="checkbox"> Fashion</label>
+                    <label><input type="checkbox"> Home & Living</label>
+                    <label><input type="checkbox"> Sports</label>
+                    <label><input type="checkbox"> Beauty</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <label><input type="checkbox"> Under ₹1,000</label>
+                    <label><input type="checkbox"> ₹1,000 - ₹5,000</label>
+                    <label><input type="checkbox"> ₹5,000 - ₹10,000</label>
+                    <label><input type="checkbox"> ₹10,000 - ₹25,000</label>
+                    <label><input type="checkbox"> Above ₹25,000</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Rating</h4>
+                    <label><input type="checkbox"> ★★★★★ & above</label>
+                    <label><input type="checkbox"> ★★★★☆ & above</label>
+                    <label><input type="checkbox"> ★★★☆☆ & above</label>
+                </div>
+
+                <button class="filter-clear">Clear All Filters</button>
+            </aside>
+
+            <div class="products-main">
+                <div class="products-toolbar">
+                    <div class="results-count">Showing 24 of 1,250 products</div>
+                    <select class="sort-select">
+                        <option>Sort by: Popular</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                        <option>Rating: High to Low</option>
+                    </select>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">📱<span class="product-badge">NEW</span></div>
+                        <div class="product-info">
+                            <div class="product-category">Electronics</div>
+                            <div class="product-name">Galaxy Ultra Pro X</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹45,999</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">👟<span class="product-badge">SALE</span></div>
+                        <div class="product-info">
+                            <div class="product-category">Fashion</div>
+                            <div class="product-name">AirRun Pro Sneakers</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(189)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹3,499</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">🎧</div>
+                        <div class="product-info">
+                            <div class="product-category">Electronics</div>
+                            <div class="product-name">SoundMax Wireless</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(567)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹8,999</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">⌚<span class="product-badge">HOT</span></div>
+                        <div class="product-info">
+                            <div class="product-category">Electronics</div>
+                            <div class="product-name">Pulse Smartwatch Elite</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(423)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹12,499</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">💼</div>
+                        <div class="product-info">
+                            <div class="product-category">Fashion</div>
+                            <div class="product-name">Executive Leather Bag</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹5,999</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">🎮<span class="product-badge">NEW</span></div>
+                        <div class="product-info">
+                            <div class="product-category">Gaming</div>
+                            <div class="product-name">NextGen Console Pro</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(892)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹38,999</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">📷</div>
+                        <div class="product-info">
+                            <div class="product-category">Electronics</div>
+                            <div class="product-name">ProShot Camera 4K</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(301)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹55,999</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">🕶️<span class="product-badge">SALE</span></div>
+                        <div class="product-info">
+                            <div class="product-category">Fashion</div>
+                            <div class="product-name">Designer Sunglasses</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(98)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹2,499</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="window.location.href='product-detail.html'">
+                        <div class="product-image">💻</div>
+                        <div class="product-info">
+                            <div class="product-category">Electronics</div>
+                            <div class="product-name">UltraBook Pro 15</div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(445)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">₹75,999</div>
+                                <button class="add-to-cart" onclick="event.stopPropagation(); addToCart()">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <button class="page-btn">← Prev</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">4</button>
+                    <button class="page-btn">Next →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Gabru</h3>
+                <p>Redefining online shopping with curated collections and exceptional service.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul class="footer-links">
+                    <li><a href="deals.html">New Arrivals</a></li>
+                    <li><a href="products.html">Best Sellers</a></li>
+                    <li><a href="deals.html">Sale</a></li>
+                    <li><a href="categories.html">Collections</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gabru. Crafted with precision and passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
